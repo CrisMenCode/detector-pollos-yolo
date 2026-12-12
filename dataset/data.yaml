@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['broiler']
+
+roboflow:
+  workspace: thesis-project-oaap4
+  project: cobb500-broilers
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/thesis-project-oaap4/cobb500-broilers/dataset/3
